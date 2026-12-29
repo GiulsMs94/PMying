@@ -94,7 +94,7 @@ node test/debug.browser.js
 
 ## Rights
 
-© 2026 GiulsMs94. All rights reserved.
+© 2026 Giulia Gurnari. All rights reserved.
 
 The code, texts and design are not under an open licence. You may not copy, change, distribute or use them in other products without written permission. If this repository is public, GitHub's terms still let other users view and fork it on GitHub.
 
