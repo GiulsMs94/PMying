@@ -6,6 +6,8 @@ PMying is a dashboard for people who manage several projects at once. It puts th
 
 It does not replace the project manager. The app does the sums, the person decides.
 
+> **This is a prototype.** It is a personal project that shows an idea, not a finished product. Use it at your own risk: see [Disclaimer](#disclaimer).
+
 ## What it does
 
 - **Urgency.** Projects are grouped as "Act now", "Watch" and "On track", always with the reason.
@@ -104,4 +106,10 @@ The fonts Schibsted Grotesk and Archivo belong to their authors and are under th
 
 Jira, Confluence, ClickUp and Google are trademarks of their owners. PMying is not connected with them.
 
-The app is provided as is, without warranty. Forecasts are estimates: check them before you decide.
+## Disclaimer
+
+PMying is a prototype. It is provided "as is", without warranties of any kind, and it may contain errors, change or stop working. No support or updates are promised.
+
+To the extent allowed by law, the author accepts no liability for damage or loss that comes from using it, or from not being able to use it. This includes lost data, wrong forecasts, missed deadlines, costs, and decisions made with its results.
+
+You are responsible for checking the numbers, keeping backups and having the right to enter the data you use.
