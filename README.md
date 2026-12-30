@@ -2,6 +2,8 @@
 
 **Know which project needs you today.**
 
+**[Try it in your browser](https://giulsms94.github.io/PMying/)**, with invented sample projects.
+
 PMying is a dashboard for people who manage several projects at once. It puts them in order of urgency, says why, and keeps a diary of what happened in each one. It is one HTML file: no installation, no account, no subscription.
 
 It does not replace the project manager. The app does the sums, the person decides.
@@ -23,12 +25,12 @@ The app opens in English and is also available in Italian.
 
 ## Usage
 
-1. Download `index.html` and open it in a browser. It starts with invented sample projects, which you can edit or delete.
+1. [Open the app](https://giulsms94.github.io/PMying/), or download `index.html` and open it in a browser. The two do not share data: to move it, use a backup. The app starts with invented sample projects, which you can edit or delete.
 2. Press "Add project", at the bottom right. Write the name, the budget, the work used and the percentage of work done, then confirm.
 3. Open the project and add its milestones, deliverables, risks and scope.
 4. Keep the numbers and the diary up to date. The first page shows where to start each day.
 5. When a client asks for a change, evaluate it in "Change requests". When you need to tell others how things stand, use "Weekly report".
-6. Download a backup now and then from "Backups", and always before you replace the file with a new version.
+6. Download a backup now and then from "Backups". The page online updates by itself; if you use the file, download a backup before you replace it.
 
 To show the app without showing your projects, open it in a private window: it starts again from the samples.
 
@@ -40,10 +42,11 @@ A second version runs in your own Google account with Google Apps Script. It rea
 
 ## Privacy
 
-**The normal version (`index.html`)**
+**The normal version (online or `index.html`)**
 
 - Projects, notes and automatic backups are saved in the storage of the browser you are using. They are not encrypted there: anyone who can use that browser can read them.
-- The app sends nothing over the network. A rule inside the page blocks connections to other sites. There are no cookies, analytics, ads or accounts.
+- Once it is open, the app sends nothing over the network. A rule inside the page blocks connections to other sites. There are no cookies, analytics, ads or accounts.
+- The page online is hosted by GitHub Pages. What you write does not reach GitHub, but GitHub [records the IP address of visitors](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security. Other pages under giulsms94.github.io share the same browser storage and could technically read it, so for confidential data use the downloaded file.
 - Clearing the browser data deletes the projects and the automatic backups.
 - A downloaded backup can be read by anyone who has the file, unless you give it a password. With a password it is encrypted (AES-256). The password is not saved anywhere, and a forgotten one cannot be recovered.
 
